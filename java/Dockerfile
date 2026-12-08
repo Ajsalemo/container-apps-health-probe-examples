@@ -1,4 +1,4 @@
-FROM maven:3.10.0-eclipse-temurin AS build
+FROM maven:3.10.2-eclipse-temurin AS build
 WORKDIR /usr/src/app
 COPY . /usr/src/app
 
